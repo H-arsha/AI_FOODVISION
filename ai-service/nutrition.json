@@ -1,0 +1,12 @@
+{
+    "pizza": {
+        "calories": 266,
+        "protein": 11,
+        "carbs": 33,
+        "fat": 10,
+        "allergens": [
+            "gluten",
+            "dairy"
+        ]
+    }
+}
